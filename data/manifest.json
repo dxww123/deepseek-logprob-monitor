@@ -1,0 +1,484 @@
+{
+  "audit_status_counts": {
+    "valid": 1428897,
+    "invalid": 246,
+    "started": 105,
+    "error": 567
+  },
+  "files": [
+    {
+      "file": "tracks/cluster_history_flash.jsonl.gz",
+      "records": 2732,
+      "sha256": "ca69d3764b528c6b29cb2a12e068b6863fa9d6c5730d5d2f62cac66e6669e471",
+      "bytes": 299386,
+      "first": "2026-08-25 15:00:00",
+      "last": "2026-12-11 23:02:38"
+    },
+    {
+      "file": "tracks/cluster_history_flash_dsh_minimal.jsonl.gz",
+      "records": 2540,
+      "sha256": "38f6a37b0efc4119cbcbe26c634c644d024137d9f26e4c1d67d1969ef0406ad1",
+      "bytes": 344051,
+      "first": "2026-09-01 04:04:04",
+      "last": "2026-12-11 23:02:38"
+    },
+    {
+      "file": "tracks/cluster_history_flash_dsh_ptc.jsonl.gz",
+      "records": 2539,
+      "sha256": "a07f19307f1c202676cb1560ef89f2febf1642219ec4aee637e7875f979081c2",
+      "bytes": 347708,
+      "first": "2026-09-01 04:04:04",
+      "last": "2026-12-11 23:02:38"
+    },
+    {
+      "file": "tracks/cluster_history_flash_dsh_standard.jsonl.gz",
+      "records": 2539,
+      "sha256": "75ab666c6b63494b6396b9c826c1f39fd37cfd74086d96425dd1c96f03a8021f",
+      "bytes": 346907,
+      "first": "2026-09-01 04:04:04",
+      "last": "2026-12-11 23:02:38"
+    },
+    {
+      "file": "tracks/cluster_history_pro.jsonl.gz",
+      "records": 2787,
+      "sha256": "e1996759eb43ce03506d45806dde28843578533488601e44571ef018546cc6af",
+      "bytes": 169265,
+      "first": "2026-08-22 16:01:06",
+      "last": "2026-12-11 23:00:12"
+    },
+    {
+      "file": "tracks/cluster_history_pro_dsh_minimal.jsonl.gz",
+      "records": 2553,
+      "sha256": "41bc4f833f397fc4992d74344885dda0e848346e32ed5cb41eb4cbf4d5af1bbf",
+      "bytes": 175770,
+      "first": "2026-09-01 04:00:11",
+      "last": "2026-12-11 23:00:12"
+    },
+    {
+      "file": "tracks/cluster_history_pro_dsh_ptc.jsonl.gz",
+      "records": 2553,
+      "sha256": "53ac7d73f54195a7ef004133b783c20c3de2155148c3230be0b577fa72e65b6e",
+      "bytes": 174987,
+      "first": "2026-09-01 04:00:11",
+      "last": "2026-12-11 23:00:12"
+    },
+    {
+      "file": "tracks/cluster_history_pro_dsh_standard.jsonl.gz",
+      "records": 2553,
+      "sha256": "3b45cbcaa3b06f6601970d589a897561c211239c7807172bf3c1fc5f1efd35f9",
+      "bytes": 175535,
+      "first": "2026-09-01 04:00:11",
+      "last": "2026-12-11 23:00:12"
+    },
+    {
+      "file": "tracks/cluster_history_vision_exp.jsonl.gz",
+      "records": 2142,
+      "sha256": "1f3051e9de3ad885721f0848e5ab39ab7e5429e1da6c4449a2ff78fb44c0496e",
+      "bytes": 210833,
+      "first": "2026-08-31 21:33:18",
+      "last": "2026-11-09 16:03:31"
+    },
+    {
+      "file": "tracks/cluster_history_vision_exp_dsh_minimal.jsonl.gz",
+      "records": 2140,
+      "sha256": "c5812b951ac08e45008e799cc0bb19aa892d544dbd605153426c618cd9368a06",
+      "bytes": 242806,
+      "first": "2026-09-01 04:07:30",
+      "last": "2026-11-09 16:03:31"
+    },
+    {
+      "file": "tracks/cluster_history_vision_exp_dsh_ptc.jsonl.gz",
+      "records": 2140,
+      "sha256": "644943909d4b9aa55221b7a8e32e1676a38bbce47654ed535f299e03a0e6f975",
+      "bytes": 240201,
+      "first": "2026-09-01 04:07:30",
+      "last": "2026-11-09 16:03:31"
+    },
+    {
+      "file": "tracks/cluster_history_vision_exp_dsh_standard.jsonl.gz",
+      "records": 2140,
+      "sha256": "1c7742f1e140785215ed69dd98f5228280611786e937cc9a411937983672a084",
+      "bytes": 242726,
+      "first": "2026-09-01 04:07:30",
+      "last": "2026-11-09 16:03:31"
+    },
+    {
+      "file": "tracks/known_states_flash.json",
+      "records": 322,
+      "sha256": "a2ee41e3be3dd97cbbbf0f0146976385d819744fc59d2fc5e565827a8055d1b9",
+      "bytes": 142986
+    },
+    {
+      "file": "tracks/known_states_flash_dsh_minimal.json",
+      "records": 561,
+      "sha256": "2253611bdb8863cb5cbf3fc34369fa7f4918cff962ceec343121bf052c1adc72",
+      "bytes": 288741
+    },
+    {
+      "file": "tracks/known_states_flash_dsh_ptc.json",
+      "records": 621,
+      "sha256": "606b503b5430c126eba7a3340b85930ffc2400f0e5c862601738e23385587469",
+      "bytes": 305157
+    },
+    {
+      "file": "tracks/known_states_flash_dsh_standard.json",
+      "records": 643,
+      "sha256": "b6e09f25f1d73b7f729839730a63f3185629c20157cd26dbd18058b945371365",
+      "bytes": 304048
+    },
+    {
+      "file": "tracks/known_states_pro.json",
+      "records": 25,
+      "sha256": "be0244ae7151bfbb210169dca5447d0b8c208c0bc51e7da4ebd217e207f3114d",
+      "bytes": 10987
+    },
+    {
+      "file": "tracks/known_states_pro_dsh_minimal.json",
+      "records": 32,
+      "sha256": "b6a8bad03947b7fa4bf1d00165411a1d7b9482d2887a735f044e92b3b9707112",
+      "bytes": 15602
+    },
+    {
+      "file": "tracks/known_states_pro_dsh_ptc.json",
+      "records": 74,
+      "sha256": "55f4d10dbc233cc18397a97d2163d785fba03bb712fac572bd94902095efed36",
+      "bytes": 36313
+    },
+    {
+      "file": "tracks/known_states_pro_dsh_standard.json",
+      "records": 54,
+      "sha256": "0cfb8467d463f48e9c5f91487e8a93c07e22ff55a251d9ae400467dab8c5d820",
+      "bytes": 26328
+    },
+    {
+      "file": "tracks/known_states_vision_exp.json",
+      "records": 226,
+      "sha256": "e8b91b7a6b350727a6d3e7619c23a0dbc641850b9945c52fe534b87dea510264",
+      "bytes": 101625
+    },
+    {
+      "file": "tracks/known_states_vision_exp_dsh_minimal.json",
+      "records": 347,
+      "sha256": "7dcd1e16de0447430627fdc4432ba4d09b872a620a050ee239b7bc5eae6e48dd",
+      "bytes": 178460
+    },
+    {
+      "file": "tracks/known_states_vision_exp_dsh_ptc.json",
+      "records": 396,
+      "sha256": "9480898ef1bee771da4776891b46f5be3731ad9d4d5272c7ff3d89cb9ded7041",
+      "bytes": 190650
+    },
+    {
+      "file": "tracks/known_states_vision_exp_dsh_standard.json",
+      "records": 366,
+      "sha256": "ecb4bb958a938fb0854c83bbbfe0ada39345fcbbe6ed4a1418a22c3ad8924322",
+      "bytes": 171340
+    },
+    {
+      "file": "pre-split/cluster_history_flash.jsonl.gz",
+      "records": 195,
+      "sha256": "dbc5b02c6c57f411be1f3a4e2273d3b017e846d9c1d00d09da1e352c02fcfa2f",
+      "bytes": 5575,
+      "first": "2026-08-25 15:00:00",
+      "last": "2026-09-01 03:12:22"
+    },
+    {
+      "file": "pre-split/cluster_history_flash_dsh_minimal.jsonl.gz",
+      "records": 3,
+      "sha256": "0a8980d95d91b763a833a1496899890cbac616c6e2d6da062fe67afd7f11662b",
+      "bytes": 318,
+      "first": "2026-09-01 02:14:07",
+      "last": "2026-09-01 03:12:22"
+    },
+    {
+      "file": "pre-split/cluster_history_flash_dsh_ptc.jsonl.gz",
+      "records": 3,
+      "sha256": "3edfddb1d91a7321036f6289a2237b55ca5c232a290631c4aca3fe4ac5199679",
+      "bytes": 321,
+      "first": "2026-09-01 02:14:07",
+      "last": "2026-09-01 03:12:22"
+    },
+    {
+      "file": "pre-split/cluster_history_flash_dsh_standard.jsonl.gz",
+      "records": 3,
+      "sha256": "9bf96a1197f4a70b2ff9609060a2abb3334b9658cb74fbdfe339ff1a38b1d6b9",
+      "bytes": 313,
+      "first": "2026-09-01 02:14:07",
+      "last": "2026-09-01 03:12:22"
+    },
+    {
+      "file": "pre-split/cluster_history_pro.jsonl.gz",
+      "records": 237,
+      "sha256": "891007ca3fd8a49dcf58452fbafa94056acb7ccce44ba570baab4012a373091d",
+      "bytes": 7166,
+      "first": "2026-08-22 16:01:06",
+      "last": "2026-09-01 03:08:57"
+    },
+    {
+      "file": "pre-split/cluster_history_pro_dsh_minimal.jsonl.gz",
+      "records": 3,
+      "sha256": "254787464f5a37ed6690a57eda499a91858a8c0cc9f52e0906665be6f3fa1247",
+      "bytes": 332,
+      "first": "2026-09-01 02:05:05",
+      "last": "2026-09-01 03:08:57"
+    },
+    {
+      "file": "pre-split/cluster_history_pro_dsh_ptc.jsonl.gz",
+      "records": 3,
+      "sha256": "68b8989dc0b9ae525ae81b625d1f770a89a66b558acf9dbe870c419c91ecd26b",
+      "bytes": 338,
+      "first": "2026-09-01 02:05:05",
+      "last": "2026-09-01 03:08:57"
+    },
+    {
+      "file": "pre-split/cluster_history_pro_dsh_standard.jsonl.gz",
+      "records": 3,
+      "sha256": "989ad995f4cc83d326d8b65ce42efc721645bc870fb915f20df8d2907c1ec174",
+      "bytes": 320,
+      "first": "2026-09-01 02:05:05",
+      "last": "2026-09-01 03:08:57"
+    },
+    {
+      "file": "pre-split/cluster_history_vision_exp.jsonl.gz",
+      "records": 3,
+      "sha256": "b4bb2995a6404f55845abbfd5c357aae0473d953905ca1b74c962e51b5787a94",
+      "bytes": 306,
+      "first": "2026-08-31 21:33:18",
+      "last": "2026-09-01 03:14:36"
+    },
+    {
+      "file": "pre-split/cluster_history_vision_exp_dsh_minimal.jsonl.gz",
+      "records": 1,
+      "sha256": "df266fcc70d304b0aaca1d677d7513716df5c3549265007592cb24c2e8836df1",
+      "bytes": 230,
+      "first": "2026-09-01 03:14:36",
+      "last": "2026-09-01 03:14:36"
+    },
+    {
+      "file": "pre-split/cluster_history_vision_exp_dsh_ptc.jsonl.gz",
+      "records": 1,
+      "sha256": "5a13b70f8226fd8515a03671adb4921b6082d2fd2d0dc5ed00967efd45a1cd8d",
+      "bytes": 245,
+      "first": "2026-09-01 03:14:36",
+      "last": "2026-09-01 03:14:36"
+    },
+    {
+      "file": "pre-split/cluster_history_vision_exp_dsh_standard.jsonl.gz",
+      "records": 1,
+      "sha256": "f3d89983df1ab8cf9b7626124d15f5def27b2c8942b3da8b84d0c48b800d2278",
+      "bytes": 246,
+      "first": "2026-09-01 03:14:36",
+      "last": "2026-09-01 03:14:36"
+    },
+    {
+      "file": "pre-split/known_states_flash.json",
+      "records": 47,
+      "sha256": "fceb38432d258af26668367b45c2f31fd0ea60251546f1ab53124c894d61bb3e",
+      "bytes": 22138
+    },
+    {
+      "file": "pre-split/known_states_pro.json",
+      "records": 64,
+      "sha256": "4456538180aa7abdbf23ed04e1166536ae10e0f0490618c38dcdd95e7e9513ba",
+      "bytes": 30013
+    },
+    {
+      "file": "pre-split/known_states_vision_exp.json",
+      "records": 32,
+      "sha256": "615a78a03630afe36db8fa936537e81d8181e1701021e505fa37440d1005f0b5",
+      "bytes": 16124
+    },
+    {
+      "file": "tracks/cache_probe_history.jsonl.gz",
+      "records": 16135,
+      "sha256": "2b1ed22f1ff658de91224656962ba8be36bd3481aa2994090baf91dbf6e44e9f",
+      "bytes": 2152503,
+      "first": "2026-09-30 10:36:09",
+      "last": "2026-12-11 23:25:11"
+    },
+    {
+      "file": "legacy/logprob_history.jsonl.gz",
+      "records": 122,
+      "sha256": "4ac9356789fff26badd7c1845bc799cf9643fb9e01bafd13d0f8ef25ec182459",
+      "bytes": 7533,
+      "first": "2026-08-07 11:44:45",
+      "last": "2026-08-22 16:00:03"
+    },
+    {
+      "file": "legacy/history.jsonl.gz",
+      "records": 5,
+      "sha256": "968f6e04156a3ae55083de7a69d68399ba1c7b6b93322cde332cf8b3181488f0",
+      "bytes": 419,
+      "first": "2026-08-07 11:02:47",
+      "last": "2026-08-07 11:30:21"
+    },
+    {
+      "file": "experiments/deepseek-flash_logprob_raw.jsonl.gz",
+      "records": 1,
+      "sha256": "3ed3994e669434f0bbcf00ef1f4f90f33c14e373f3d5b85043ae87cbaffd53d9",
+      "bytes": 262,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/deepseek-v4-pro_logprob_raw.jsonl.gz",
+      "records": 718,
+      "sha256": "053a02682b0f1c3ae81ac7cb7047e1706e820e069c8a1107aefa3d8a861704c6",
+      "bytes": 12417,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/tmp_100_raw.jsonl.gz",
+      "records": 100,
+      "sha256": "30187c37436d532624ac6b93ce0a39edb57815d7c7d52beccf8555d7fc06a223",
+      "bytes": 2291,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/tmp_500_raw.jsonl.gz",
+      "records": 500,
+      "sha256": "37a067aa066c26fcca826f41b3c26253d46608e7cf556a2b4f51a7c480ec7ef9",
+      "bytes": 8738,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/tmp_500_raw_flash.jsonl.gz",
+      "records": 500,
+      "sha256": "08f9f7af599ace2503910c90b25c1593e1f464b1ff953a5dbe193f6405dd9738",
+      "bytes": 2249,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/tmp_1000_flash.jsonl.gz",
+      "records": 1000,
+      "sha256": "233a94127b8a6c94b546514200892669e7a72a415fd3466a595d9acf559c38b6",
+      "bytes": 5116,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/tmp_1000_flash_0825.jsonl.gz",
+      "records": 1000,
+      "sha256": "e92422ae7fa0c1468633a0cf571962ab3d368df6257cd6ebda1e37d1dcd2742b",
+      "bytes": 12732,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/tmp_1000_pro_0825.jsonl.gz",
+      "records": 1000,
+      "sha256": "f3461cab51229f37c7f39750eb632ee6152708b6dc7f087740eeb1c13128b817",
+      "bytes": 17643,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/tmp_1000_track18.jsonl.gz",
+      "records": 1000,
+      "sha256": "e4992b99bff1680ee77bff707f404a0a9215df4927004001f75388738908b905",
+      "bytes": 16626,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/tmp_vision_probe_50.jsonl.gz",
+      "records": 50,
+      "sha256": "1e0a44b886c72b47e0444070af8e185c8a3f9ede85ef26b153d46ea01361a2b3",
+      "bytes": 1676,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/identity-probe-no-id.jsonl.gz",
+      "records": 300,
+      "sha256": "9090f9bd4fc3ad74e46c42cbe9b39ea5ce381d9b0b00a910a4a20c60c37c73fd",
+      "bytes": 5572,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/identity-probe-variant-b.jsonl.gz",
+      "records": 300,
+      "sha256": "7b022c6d9f2f9d40538d3e76837a8e39b927de460b5db818a423a093836f9062",
+      "bytes": 5810,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "experiments/identity-probe-variant-c.jsonl.gz",
+      "records": 300,
+      "sha256": "5e15b38a32c92862a0ae2c270b3db4400808050f69d3c518127c620f33478ba3",
+      "bytes": 6148,
+      "first": null,
+      "last": null
+    },
+    {
+      "file": "requests/attempts-001.jsonl.gz",
+      "records": 200000,
+      "sha256": "d782fe5ea8e3c26012cb8336629a76db7b0ae65d63594e22693ef12afe1dae9a",
+      "bytes": 45971309,
+      "first": "2026-09-30T14:25:05.306408+00:00",
+      "last": "2026-10-05T15:32:35.122610+00:00"
+    },
+    {
+      "file": "requests/attempts-002.jsonl.gz",
+      "records": 200000,
+      "sha256": "56c15ca7df25764aa3b28af89a2a810771fdc86d9056df2c35bc9108de8dbc8b",
+      "bytes": 46198862,
+      "first": "2026-10-05T15:32:35.223760+00:00",
+      "last": "2026-10-11T07:02:52.355992+00:00"
+    },
+    {
+      "file": "requests/attempts-003.jsonl.gz",
+      "records": 200000,
+      "sha256": "9bb37c0ca68403c622970367ee47d3cae8bf68dd4bd16bdb0964ce31b5d74513",
+      "bytes": 43890215,
+      "first": "2026-10-11T07:02:52.593108+00:00",
+      "last": "2026-10-17T03:32:38.320066+00:00"
+    },
+    {
+      "file": "requests/attempts-004.jsonl.gz",
+      "records": 200000,
+      "sha256": "738ac8234eecba5b88ae9c41d8bce916c2454282b924bb6226f625d4032cd18c",
+      "bytes": 44880078,
+      "first": "2026-10-17T03:32:38.456829+00:00",
+      "last": "2026-10-23T00:04:30.622059+00:00"
+    },
+    {
+      "file": "requests/attempts-005.jsonl.gz",
+      "records": 200000,
+      "sha256": "48b55b68ebebc32ce9227e68e4d5fc7b5f1886f79dcfd6f9a145c6af6a46a202",
+      "bytes": 44192289,
+      "first": "2026-10-23T00:04:30.713726+00:00",
+      "last": "2026-11-02T16:06:47.998601+00:00"
+    },
+    {
+      "file": "requests/attempts-006.jsonl.gz",
+      "records": 200000,
+      "sha256": "4354a1bc3c3143f821d1bb92dd45258ad00c42326a3a184ca636c1dc248901b2",
+      "bytes": 48067290,
+      "first": "2026-11-02T16:06:47.998601+00:00",
+      "last": "2026-11-18T20:01:45.160910+00:00"
+    },
+    {
+      "file": "requests/attempts-007.jsonl.gz",
+      "records": 200000,
+      "sha256": "460ae8fe2e96c78cc10d017d0c5fa7e83d4b31cac0418d609a4cfbabafbb7c49",
+      "bytes": 50084938,
+      "first": "2026-11-18T20:01:45.417131+00:00",
+      "last": "2026-12-09T09:00:21.508776+00:00"
+    },
+    {
+      "file": "requests/attempts-008.jsonl.gz",
+      "records": 29815,
+      "sha256": "c87be0cc2f8d224056c756b5dd73b5708423b4ef90b6cffef6bae3dd32b29bf7",
+      "bytes": 7263286,
+      "first": "2026-12-09T09:00:21.760725+00:00",
+      "last": "2026-12-11T15:25:12.802632+00:00"
+    }
+  ]
+}
